@@ -1,6 +1,10 @@
 streamlit
-pdfminer.six
-sentence-transformers
-scikit-learn
-groq
+opencv-python-headless
+numpy
 python-dotenv
+pdfminer.six
+pandas
+Pillow
+scikit-learn
+sentence-transformers
+groq
