@@ -1,10 +1,14 @@
 streamlit
 opencv-python-headless
 numpy
-python-dotenv
-pdfminer.six
 pandas
 Pillow
+python-dotenv
+pdfminer.six
 scikit-learn
 sentence-transformers
+transformers
+torch
+torchvision
+pytesseract
 groq
